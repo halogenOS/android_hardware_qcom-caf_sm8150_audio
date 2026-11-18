@@ -1,0 +1,43 @@
+// SPDX-FileCopyrightText: The halogenOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+// PRODUCT_COPY_FILES gives a file copied from here every license of this package. The files come
+// from The Linux Foundation, and the NOTICE file of the repository lists the BSD-3-Clause license
+// for its changes. The audio policy files also carry the Apache-2.0 notice of AOSP, a Not a
+// Contribution line and the BSD-3-Clause-Clear license of Qualcomm Innovation Center.
+package {
+    default_applicable_licenses: [
+        "hardware_qcom-caf_sm8150_audio_apache_2_0_license",
+        "hardware_qcom-caf_sm8150_audio_bsd_3_clause_as_is_license",
+        "hardware_qcom-caf_sm8150_audio_bsd_3_clause_clear_license",
+        "hardware_qcom-caf_sm8150_audio_not_a_contribution_license",
+    ],
+}
+
+license {
+    name: "hardware_qcom-caf_sm8150_audio_apache_2_0_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: [":Apache-2.0-License-Text"],
+}
+
+license {
+    name: "hardware_qcom-caf_sm8150_audio_bsd_3_clause_as_is_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-BSD-3-Clause"],
+    license_text: ["LICENSE_BSD-3-Clause-as-is"],
+}
+
+license {
+    name: "hardware_qcom-caf_sm8150_audio_bsd_3_clause_clear_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-BSD-3-Clause-Clear"],
+    license_text: ["LICENSE_BSD-3-Clause-Clear"],
+}
+
+license {
+    name: "hardware_qcom-caf_sm8150_audio_not_a_contribution_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["legacy_not_a_contribution"],
+    license_text: ["LICENSE_Not-a-Contribution"],
+}
